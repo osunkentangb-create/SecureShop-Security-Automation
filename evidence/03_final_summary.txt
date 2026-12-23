@@ -1,0 +1,6 @@
+pip-audit: PASS
+semgrep: PASS
+gitleaks: PASS
+trivy: PASS
+api-tests: PASS
+SECURITY GATE: RELEASE ALLOWED
